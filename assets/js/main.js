@@ -76,8 +76,8 @@
     img.addEventListener('error', () => {
       const label = img.getAttribute('alt') || 'Isabella Café';
       const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'>
-        <rect width='400' height='300' fill='%23F5F5F5'/>
-        <text x='50%' y='52%' text-anchor='middle' font-family='Georgia, serif' font-style='italic' font-size='22' fill='%23050505'>${label}</text>
+        <rect width='400' height='300' fill='#F5F5F5'/>
+        <text x='50%' y='52%' text-anchor='middle' font-family='Georgia, serif' font-style='italic' font-size='22' fill='#050505'>${label}</text>
       </svg>`;
       img.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
     }, { once: true });
